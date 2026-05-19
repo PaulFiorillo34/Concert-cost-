@@ -1,0 +1,3 @@
+-- See migration applied via Supabase MCP: create_concert_memories_schema
+-- Tables: concert_memories, memory_tags, memory_tag_links, media_uploads
+-- Storage bucket: concert-media with RLS on storage.objects
